@@ -15,11 +15,11 @@
             "id": 23357588,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T10:09:53Z",
-            "open_issues": 370,
+            "last_commit": "2026-11-28T10:08:32Z",
+            "open_issues": 369,
             "owner": "protocolbuffers",
             "repo": "protobuf",
-            "stars": 72213,
+            "stars": 72210,
             "topics": [
               "marshalling",
               "protobuf",
@@ -102,7 +102,7 @@
                 "open_issues": 1,
                 "owner": "toon-format",
                 "repo": "toon",
-                "stars": 25672,
+                "stars": 25673,
                 "topics": [
                   "data-format",
                   "llm",
@@ -132,10 +132,10 @@
                 "language": "Shell",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T11:35:50Z",
-                "open_issues": 344,
+                "open_issues": 345,
                 "owner": "a2aproject",
                 "repo": "A2A",
-                "stars": 26721,
+                "stars": 26737,
                 "topics": [
                   "a2a",
                   "a2a-mcp",
@@ -167,11 +167,11 @@
                 "id": 701494311,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T02:53:17Z",
+                "last_commit": "2026-11-28T09:22:30Z",
                 "open_issues": 387,
                 "owner": "BoundaryML",
                 "repo": "baml",
-                "stars": 9603,
+                "stars": 9606,
                 "topics": [
                   "boundaryml",
                   "guardrails",
@@ -206,10 +206,10 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2026-11-26T07:26:39Z",
-            "open_issues": 389,
+            "open_issues": 390,
             "owner": "ggml-org",
             "repo": "ggml",
-            "stars": 16239,
+            "stars": 16249,
             "topics": [
               "machine-learning"
             ]
@@ -238,7 +238,7 @@
             "open_issues": 152,
             "owner": "safetensors",
             "repo": "safetensors",
-            "stars": 4005,
+            "stars": 4018,
             "topics": []
           },
           "first_seen": "2026-08-28T12:05:38.755Z"
@@ -297,7 +297,7 @@
                 "open_issues": 22,
                 "owner": "mongodb",
                 "repo": "js-bson",
-                "stars": 1217,
+                "stars": 1218,
                 "topics": [
                   "bson",
                   "bson-library",
@@ -327,11 +327,11 @@
                 "id": 99045602,
                 "language": "Dart",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-27T15:52:16Z",
-                "open_issues": 323,
+                "last_commit": "2026-11-28T19:01:15Z",
+                "open_issues": 324,
                 "owner": "flutter",
                 "repo": "packages",
-                "stars": 5352,
+                "stars": 5350,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:05:38.755Z"
@@ -472,7 +472,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:20:48.522Z",
+    "last_updated": "2026-11-29T07:53:03.371Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of data serialization formats — API, ML, Agentic AI, Big Data, Configuration, and beyond",
